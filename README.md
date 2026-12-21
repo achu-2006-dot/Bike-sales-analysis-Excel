@@ -3,6 +3,9 @@ Bike Sales Analysis & Interactive Dashboard Using Excel
 Project Overview
 
 This project focuses on analyzing bike purchase data using Microsoft Excel. The dataset was cleaned and transformed, followed by analysis using PivotTables and the development of an interactive dashboard to explore bike purchasing patterns.
+## Dashboard Preview
+
+![Bike Sales Dashboard](Bike_sales_dashboard.png)
 
 Dataset Details
 
